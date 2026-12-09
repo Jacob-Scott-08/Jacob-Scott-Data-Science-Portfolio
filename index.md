@@ -37,7 +37,8 @@ As of now in my early Data Science career I am looking forward to continuing to 
 No projects yet. Check back soon!
 
 Resume
-<a href="resume.pdf" target="_blank">View My Resume (PDF)</a>
+<a href="Jacob Scott Resume DS 101.pdf" target="_blank">View My Resume (PDF)</a>
+
 
 
 
